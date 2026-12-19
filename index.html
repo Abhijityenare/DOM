@@ -4,43 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Email & Password Validator</title>
+    <title>Download Simulation</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
-        <h1>Create Account</h1>
-        <p class="subtitle">Please fill in your details</p>
 
-        <form id="signupForm" autocomplete="off">
+        <div class="download-card">
 
-            <div class="input-group">
-                <label for="email">Email Address</label>
-                <input 
-                    type="text" 
-                    id="email" 
-                    placeholder="Enter your email"
-                >
-                <small id="emailError"></small>
+            <div class="file-icon">📁</div>
+
+            <h2>Downloading File</h2>
+            <p class="file-name">Project.zip</p>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
             </div>
 
-            <div class="input-group">
-                <label for="password">Password</label>
-                <input 
-                    type="password" 
-                    id="password" 
-                    placeholder="Enter your password"
-                >
-                <small id="passwordError"></small>
-            </div>
+            <h3 id="percentage">0%</h3>
 
-          
-            <button type="submit">Create Account</button>
+            <p id="status">Ready to download</p>
 
-            <p id="successMessage"></p>
+            <button id="downloadBtn">
+                Download File
+            </button>
 
-        </form>
+        </div>
+
     </div>
 
     <script src="script.js"></script>

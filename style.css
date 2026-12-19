@@ -7,83 +7,76 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f1f3f8;
+    background: #171717;
+    color: white;
+}
+
+.container {
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.container {
-    width: 380px;
-    background: white;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
-}
-
-h1 {
+.download-card {
+    width: 350px;
+    padding: 35px 25px;
     text-align: center;
-    margin-bottom: 8px;
-    color: #222;
+    background: #252525;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
 }
 
-.subtitle {
-    text-align: center;
-    color: #777;
-    margin-bottom: 25px;
+.file-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
 }
 
-.input-group {
-    margin-bottom: 20px;
+h2 {
+    margin-bottom: 10px;
 }
 
-label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 600;
-    color: #333;
+.file-name {
+    color: #aaa;
+    margin-bottom: 30px;
 }
 
-input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    outline: none;
-    font-size: 15px;
+.progress-container {
+    height: 12px;
+    background: #444;
+    border-radius: 20px;
+    overflow: hidden;
 }
 
-input:focus {
-    border-color: #5b5eea;
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4caf50;
+    border-radius: 20px;
 }
 
-small {
-    display: none;
-    color: #e63946;
-    margin-top: 6px;
-    font-size: 12px;
+#percentage {
+    margin-top: 15px;
+    font-size: 25px;
+}
+
+#status {
+    margin: 15px 0;
+    color: #aaa;
 }
 
 button {
     width: 100%;
-    padding: 13px;
-    background: #5b5eea;
+    padding: 12px;
+    background: #4caf50;
     color: white;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     font-size: 16px;
     cursor: pointer;
 }
 
-button:hover {
-    background: #4548cf;
-}
-
-#successMessage {
-    color: green;
-    text-align: center;
-    margin-top: 15px;
-    font-weight: 600;
-    
+button:disabled {
+    background: #666;
+    cursor: not-allowed;
 }
