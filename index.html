@@ -4,36 +4,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Download Simulation</title>
+
+    <title>User Profile Cards</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
+    <div class="main">
 
-        <div class="download-card">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search users..."
+        >
 
-            <div class="file-icon">📁</div>
-
-            <h2>Downloading File</h2>
-            <p class="file-name">Project.zip</p>
-
-            <div class="progress-container">
-                <div class="progress-bar" id="progressBar"></div>
-            </div>
-
-            <h3 id="percentage">0%</h3>
-
-            <p id="status">Ready to download</p>
-
-            <button id="downloadBtn">
-                Download File
-            </button>
-
-        </div>
+        <div id="users-container"></div>
 
     </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
