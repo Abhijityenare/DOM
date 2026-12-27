@@ -1,0 +1,265 @@
+@font-face {
+  font-family: 'Sohne';
+  src: url('./Sohne-lxja1gkt.woff2') format('woff2');
+ 
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Sohne';
+    /* background-color: rgb(158, 141, 141); */
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* basic styling  */
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+
+
+
+/* header styling */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 14vh;
+    padding: 10px 16px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+}
+
+
+.left-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.left-nav ul{
+       display: flex;
+       align-items: center;
+    gap: 30px;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+.left-nav .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+   font-family: 'Sohne'
+}
+
+
+.sign-in{
+    padding: 10px 20px;
+    color: #E6971A;
+    background-color: rgb(228, 228, 228);
+    border-radius: 3px;
+}
+
+.contact{
+    padding: 10px 20px;
+   border-radius: 3px;
+    background-color: 
+#533AFD;
+    color: white;
+
+}
+
+
+/* hero styling  */
+
+.hero{
+    padding: 48px 120px
+}
+
+
+.hero p{
+    font-size: 15px;
+}
+.hero h1{
+    font-size: 35px;
+    font-weight: 300;
+    margin-top: 24px;
+    color: #020826
+;
+}
+.hero-btn{
+    display: inline-block;
+    margin-top: 32px;
+    background-color: #533AFD;
+    padding:12px 15px;
+    border-radius: 3px;
+    color: white;
+}
+
+/* Brands Logo Slider */
+
+.brands {
+    width: 100%;
+    overflow: hidden;
+    padding: 40px 0;
+    position: relative;
+
+    /* Fade effect */
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 10%,
+        black 90%,
+        transparent
+    );
+}
+
+.brands-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 80px;
+    padding-right: 80px;
+
+    animation: scroll 25s linear infinite;
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-logo img {
+    height: 28px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Balance optical size across wide vs tall wordmarks */
+.brand-logo.logo-coinbase img { height: 22px; }
+.brand-logo.logo-metlife img  { height: 25px; }
+.brand-logo.logo-google img   { height: 29px; }
+.brand-logo.logo-mindbody img { height: 29px; }
+.brand-logo.logo-ramp img     { height: 29px; }
+.brand-logo.logo-shopify img  { height: 34px; }
+.brand-logo.logo-marriott img { height: 34px; }
+
+.brands:hover .brands-track {
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+}
+
