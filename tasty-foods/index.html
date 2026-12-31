@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasty Foods — Fresh &amp; Delicious Food Delivered</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP UTILITY BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+        <span>Mon-Fri 8am-11pm, Sat-Sun 8am-12pm</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#about">About Us</a>
+        <span class="sep">|</span>
+        <a href="#footer">Contact Us</a>
+        <span class="sep">|</span>
+        <a href="#footer" id="loginLink">Login/Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+
+      <!-- Brand Logo -->
+      <a href="#home" class="logo" aria-label="Tasty Foods Home">
+        <span class="logo-top">Tasty</span>
+        <span class="logo-bottom">FOODS</span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li class="has-drop">
+            <a href="#menu">Menu
+              <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+          </li>
+          <li><a href="#menu">Order Food</a></li>
+          <li class="has-drop">
+            <a href="#news">Blog
+              <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+          </li>
+          <li class="has-drop">
+            <a href="#about">Pages
+              <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="header-actions">
+        <a href="tel:+15551575651" class="header-call">
+          <span class="call-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              <path d="M14.05 2a9 9 0 0 1 8 7.94M14.05 6A5 5 0 0 1 18 10"/>
+            </svg>
+          </span>
+          <span class="call-meta">
+            <small>Call Us to Order</small>
+            <strong>+1-555-157-5651</strong>
+          </span>
+        </a>
+
+        <button class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <a href="#menu" class="btn btn-red btn-header">Order Online</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <!-- Floating decorative herbs & chilies -->
+    <svg class="hero-decor decor-parsley" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <g fill="#2f8f2d">
+        <path d="M58 64C42 52 24 44 12 52c10 14 26 22 46 12z"/>
+        <path d="M60 60C48 38 42 18 52 8c14 10 20 30 8 52z"/>
+        <path d="M62 62c18-16 36-24 48-16-8 16-24 24-48 16z"/>
+        <path d="M56 66C36 74 20 84 18 98c16-2 30-12 38-32z"/>
+        <path d="M64 68c14 18 28 30 42 28-2-14-16-26-42-28z"/>
+        <path d="M58 62c-8-14-20-26-34-26 2 14 14 26 34 26z" fill="#3fa83c"/>
+        <path d="M62 60c8-16 20-28 34-28-2 14-14 26-34 28z" fill="#3fa83c"/>
+        <path d="M60 66c0 18 2 34-6 46 10-4 14-22 6-46z" fill="#257324"/>
+      </g>
+    </svg>
+    <img src="imgs/hero-chili.png" alt="" class="hero-decor decor-chili-left" aria-hidden="true" />
+    <img src="imgs/hero-chili.png" alt="" class="hero-decor decor-chili-right" aria-hidden="true" />
+    <img src="imgs/hero-chili.png" alt="" class="hero-decor decor-chili-right-2" aria-hidden="true" />
+
+    <div class="container hero-inner">
+      <!-- Left Text -->
+      <div class="hero-content">
+        <h1>
+          Welcome To<br />
+          Our Tasty <span class="accent-underline">Foods
+            <svg viewBox="0 0 180 14" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M3 10C48 2 130 2 177 8" stroke="#ffc222" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h1>
+        <p>
+          Egestas amet facilisis cras suspendisse orci volutpat. Enim ut et
+          amet vitae facilisi vel odio nisl. Pellentesque malesuada massa
+          proin cursus elit amet iaculis.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-yellow">Order Now</a>
+          <button type="button" class="btn btn-outline-light" id="openTableBtn">Book a Table</button>
+        </div>
+      </div>
+
+      <!-- Right Burger Showcase -->
+      <div class="hero-image">
+        <div class="hero-burger-wrap">
+          <img src="imgs/burger.png" alt="Juicy double cheeseburger with fresh lettuce, tomato, and melted cheddar" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORY BAR (GREY TORN BAND) ================= -->
+  <section class="categories torn-band" aria-label="Food Categories">
+    <div class="container categories-inner">
+      <button type="button" class="cat-item" data-jump-category="burger">
+        <div class="cat-thumb">
+          <img src="imgs/burger.png" alt="Burger" />
+        </div>
+        <span>Burger</span>
+      </button>
+
+      <button type="button" class="cat-item" data-jump-category="fries">
+        <div class="cat-thumb is-photo">
+          <img src="https://images.unsplash.com/photo-1576107232684-1279f3908594?w=300&amp;q=80" alt="French Fry" />
+        </div>
+        <span>French Fry</span>
+      </button>
+
+      <button type="button" class="cat-item" data-jump-category="pasta">
+        <div class="cat-thumb">
+          <img src="imgs/pasta.png" alt="Pasta" />
+        </div>
+        <span>Pasta</span>
+      </button>
+
+      <button type="button" class="cat-item" data-jump-category="sandwich">
+        <div class="cat-thumb">
+          <img src="imgs/sandwich.png" alt="Sandwich" />
+        </div>
+        <span>Sandwich</span>
+      </button>
+
+      <button type="button" class="cat-item" data-jump-category="drinks">
+        <div class="cat-thumb is-photo">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&amp;q=80" alt="Cold Drinks" />
+        </div>
+        <span>Cold Drinks</span>
+      </button>
+
+      <button type="button" class="cat-item" data-jump-category="combo">
+        <div class="cat-thumb">
+          <img src="imgs/combo-board.png" alt="Combo" />
+        </div>
+        <span>Combo</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= PROMO BANNERS (FLUSH 3-COLUMN STRIP) ================= -->
+  <section class="promo">
+    <div class="container">
+      <div class="promo-strip">
+
+        <!-- Pasta (Red) -->
+        <a href="#menu" class="promo-card promo-pasta" data-jump-category="pasta">
+          <div class="promo-text">
+            <h3>Pasta</h3>
+            <p>Get a <strong>20%</strong> Discount<br />On <strong>FIRST ORDER</strong></p>
+            <span class="promo-price">$10.90</span>
+          </div>
+          <div class="promo-img">
+            <img src="imgs/pasta.png" alt="Spicy tomato pasta in black bowl" />
+          </div>
+        </a>
+
+        <!-- Burger (Dark) -->
+        <a href="#menu" class="promo-card promo-burger" data-jump-category="burger">
+          <div class="promo-text">
+            <h3>Burger</h3>
+            <p>Get a <strong>20%</strong> Discount<br />On <strong>FIRST ORDER</strong></p>
+            <span class="promo-price">$12.90</span>
+          </div>
+          <div class="promo-img">
+            <img src="imgs/burger.png" alt="Gourmet double cheeseburger" />
+          </div>
+        </a>
+
+        <!-- Combo (Yellow) -->
+        <a href="#menu" class="promo-card promo-combo" data-jump-category="combo">
+          <div class="promo-text">
+            <h3>Combo</h3>
+            <p>Get a <strong>20%</strong> Discount<br />On <strong>FIRST ORDER</strong></p>
+            <span class="promo-price">$19.90</span>
+          </div>
+          <div class="promo-img">
+            <img src="imgs/combo-board.png" alt="Burger, fries and cold drink combo" />
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT TASTY FOODS ================= -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+
+      <!-- Left Image -->
+      <div class="about-image">
+        <img src="imgs/combo-board.png" alt="Wooden cutting board with burgers, fries, and iced cola" />
+      </div>
+
+      <!-- Right Text -->
+      <div class="about-content">
+        <h2 class="section-title left">About Tasty <span>Foods</span></h2>
+        <p>
+          Egestas amet facilisis cras suspendisse orci volutpat. Enim ut
+          et amet vitae facilisi vel odio nisl. Pellentesque malesuada
+          massa proin cursus elit amet iaculis.
+        </p>
+        <p>
+          Enim ut et amet vitae facilisi vel odio nisl. Pellentesque
+          malesuada massa proin cursus elit amet iaculis.
+        </p>
+
+        <ul class="about-list">
+          <li>
+            <span class="check-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>
+            </span>
+            Delicious &amp; Healthy Foods
+          </li>
+          <li>
+            <span class="check-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>
+            </span>
+            Best Price &amp; Offers
+          </li>
+          <li>
+            <span class="check-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>
+            </span>
+            Made By Fresh Ingredients
+          </li>
+        </ul>
+
+        <div class="about-buttons">
+          <a href="#menu" class="btn btn-yellow">Order Now</a>
+          <a href="#news" class="btn btn-outline-light">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= DELIVERY FEATURE STRIP (GREY TORN BAND) ================= -->
+  <section class="feature-strip torn-band">
+    <div class="container feature-grid">
+
+      <div class="feature-text feature-left">
+        <h3>Choose your<br />favourite food</h3>
+        <p>
+          Egestas amet facilisis cras suspendisse orci volutpat. Enim ut et
+          amet vitae facilisi vel odio nisl. Pellentesque malesuada massa
+          proin cursus elit amet iaculis.
+        </p>
+      </div>
+
+      <div class="feature-image">
+        <img src="imgs/delivery-rider.png" alt="Fast delivery rider on yellow scooter with 30 minute delivery bubble" />
+      </div>
+
+      <div class="feature-text feature-right">
+        <h3>Order Online<br />and Get Fast<br />Delivery</h3>
+        <p>
+          Egestas amet facilisis cras suspendisse orci volutpat. Enim ut et
+          amet vitae facilisi vel odio nisl.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= POPULAR TASTY FOODS ================= -->
+  <section class="popular" id="menu">
+    <div class="container">
+
+      <div class="section-head">
+        <h2 class="section-title">Our Popular Tasty <span>Foods</span></h2>
+        <p>
+          Enim ut et amet vitae facilisi vel odio nisl. Pellentesque malesuada
+          massa proin cursus elit amet iaculis.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" role="tablist" aria-label="Filter menu items">
+        <button type="button" class="filter-tab active" data-category="all">All Food</button>
+        <button type="button" class="filter-tab" data-category="burger">Burger</button>
+        <button type="button" class="filter-tab" data-category="pizza">Pizza</button>
+        <button type="button" class="filter-tab" data-category="sandwich">Sandwich</button>
+        <button type="button" class="filter-tab" data-category="drinks">Cold Drinks</button>
+        <button type="button" class="filter-tab" data-category="pasta">Pasta</button>
+        <button type="button" class="filter-tab" data-category="combo">Combo</button>
+      </div>
+
+      <!-- Product Grid (4x2) -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- Card 1: Spicy Burger -->
+        <article class="food-card" data-category="burger" data-id="spicy-burger" data-name="Spicy Burger" data-price="10.90" data-img="imgs/burger.png">
+          <button type="button" class="wish-btn" aria-label="Add Spicy Burger to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/burger.png" alt="Spicy Burger" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Spicy Burger</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Spicy Burger">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: French Fry (Featured active look matching screenshot) -->
+        <article class="food-card is-featured" data-category="fries" data-id="french-fry" data-name="French Fry" data-price="10.90" data-img="https://images.unsplash.com/photo-1576107232684-1279f3908594?w=400&amp;q=80">
+          <button type="button" class="wish-btn active" aria-label="Remove French Fry from wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb is-photo">
+            <img src="https://images.unsplash.com/photo-1576107232684-1279f3908594?w=400&amp;q=80" alt="French Fry" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>French Fry</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view French Fry">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Pasta -->
+        <article class="food-card" data-category="pasta" data-id="pasta" data-name="Pasta" data-price="10.90" data-img="imgs/pasta.png">
+          <button type="button" class="wish-btn" aria-label="Add Pasta to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/pasta.png" alt="Pasta" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Pasta</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Pasta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Sandwich -->
+        <article class="food-card" data-category="sandwich" data-id="sandwich" data-name="Sandwich" data-price="10.90" data-img="imgs/sandwich.png">
+          <button type="button" class="wish-btn" aria-label="Add Sandwich to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/sandwich.png" alt="Sandwich" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Sandwich</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Sandwich">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Cold Drinks -->
+        <article class="food-card" data-category="drinks" data-id="cold-drinks" data-name="Cold Drinks" data-price="10.90" data-img="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&amp;q=80">
+          <button type="button" class="wish-btn" aria-label="Add Cold Drinks to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb is-photo">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&amp;q=80" alt="Cold Drinks" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Cold Drinks</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Cold Drinks">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Combo 1 -->
+        <article class="food-card" data-category="combo" data-id="combo-1" data-name="Combo 1" data-price="10.90" data-img="imgs/combo-board.png">
+          <button type="button" class="wish-btn" aria-label="Add Combo 1 to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/combo-board.png" alt="Combo 1" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Combo 1</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Combo 1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7: Combo 2 -->
+        <article class="food-card" data-category="combo" data-id="combo-2" data-name="Combo 2" data-price="10.90" data-img="imgs/fried-chicken.png">
+          <button type="button" class="wish-btn" aria-label="Add Combo 2 to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/fried-chicken.png" alt="Combo 2" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Combo 2</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Combo 2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8: Combo 3 -->
+        <article class="food-card" data-category="combo" data-id="combo-3" data-name="Combo 3" data-price="10.90" data-img="imgs/lasagna.png">
+          <button type="button" class="wish-btn" aria-label="Add Combo 3 to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/lasagna.png" alt="Combo 3" />
+          </div>
+          <div class="food-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <h4>Combo 3</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$10.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Combo 3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Extra card shown when "Pizza" filter or "View All" is clicked -->
+        <article class="food-card is-extra" data-category="pizza" data-id="pepperoni-pizza" data-name="Pepperoni Pizza" data-price="14.90" data-img="imgs/pizza.png">
+          <button type="button" class="wish-btn" aria-label="Add Pepperoni Pizza to wishlist">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+          <div class="food-thumb">
+            <img src="imgs/pizza.png" alt="Pepperoni Pizza" />
+          </div>
+          <div class="food-stars" aria-label="5 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span>
+          </div>
+          <h4>Pepperoni Pizza</h4>
+          <p class="food-sub">Get a 20% Discount On<br />First Order</p>
+          <span class="food-price">$14.90</span>
+          <div class="food-actions">
+            <button type="button" class="icon-circle quick-btn" title="Quick Add" aria-label="Quick view Pepperoni Pizza">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+            <button type="button" class="add-cart-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="popular-cta">
+        <button type="button" class="btn btn-red" id="viewAllBtn">View All Products</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CUSTOMER FEEDBACKS (GREY TORN BAND) ================= -->
+  <section class="testimonials torn-band" id="testimonials">
+    <div class="container">
+
+      <div class="section-head">
+        <h2 class="section-title">Our Customer <span>Feedbacks</span></h2>
+        <p>
+          Magna sed sagittis non in mattis ultrices fermentum neque maecenas.
+          Leo diam justo ac vel eleifend placerat volutpat.
+        </p>
+      </div>
+
+      <div class="testimonial-grid">
+
+        <article class="testimonial-card">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <div class="testimonial-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <p>
+            Tellus ultrices egestas justo duis. Leo at quam ultrices turpis
+            libero facilisis faucibus. Nulla elementum sed senectus nunc dolor
+            augue. Blandit hac tempus at blandit urna libero.
+          </p>
+          <div class="testimonial-author">
+            <h5>Paul K. Selden</h5>
+            <span>Organizer</span>
+          </div>
+          <img src="imgs/pasta.png" alt="Pasta dish" class="testimonial-dish" />
+        </article>
+
+        <article class="testimonial-card">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <div class="testimonial-stars" aria-label="4 out of 5 stars">
+            <span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star on">★</span><span class="star">★</span>
+          </div>
+          <p>
+            Tellus ultrices egestas justo duis. Leo at quam ultrices turpis
+            libero facilisis faucibus. Nulla elementum sed senectus nunc dolor
+            augue. Blandit hac tempus at blandit urna libero.
+          </p>
+          <div class="testimonial-author">
+            <h5>Paul K. Selden</h5>
+            <span>Organizer</span>
+          </div>
+          <img src="imgs/pasta.png" alt="Pasta dish" class="testimonial-dish" />
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LATEST FOODS NEWS ================= -->
+  <section class="news" id="news">
+    <div class="container">
+
+      <div class="section-head">
+        <h2 class="section-title">Our Latest Foods <span>News</span></h2>
+        <p>
+          Aliquam quam pellentesque diam tincidunt eget purus. Faucibus ex
+          nulla in amet varius risus sed mollis cras.
+        </p>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card is-active">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=700&amp;q=80" alt="Fresh tomato pasta on white plate" />
+          </div>
+          <div class="news-info">
+            <h4>Lorem condimentum id libero orci.</h4>
+            <p>Aliquet elementum ultricies est lorem at faucibus.</p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-thumb">
+            <img src="imgs/gallery-1.jpg" alt="Gourmet cheeseburger on dark wooden table" />
+          </div>
+          <div class="news-info">
+            <h4>Lorem condimentum id libero orci.</h4>
+            <p>Aliquet elementum ultricies est lorem at faucibus.</p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&amp;q=80" alt="Fresh cheesy pizza slice" />
+          </div>
+          <div class="news-info">
+            <h4>Lorem condimentum id libero orci.</h4>
+            <p>Aliquet elementum ultricies est lorem at faucibus.</p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOODS GALLERY (FULL-BLEED 5-COLUMN) ================= -->
+  <section class="gallery">
+    <div class="container">
+      <div class="section-head gallery-head">
+        <h2 class="section-title">Foods <span>Gallery</span></h2>
+      </div>
+    </div>
+
+    <div class="gallery-strip">
+      <a href="#" class="gallery-item"><img src="imgs/gallery-1.jpg" alt="Burger on patio table" /></a>
+      <a href="#" class="gallery-item"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&amp;q=80" alt="Creamy penne pasta" /></a>
+      <a href="#" class="gallery-item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&amp;q=80" alt="Delicious cheesy pizza" /></a>
+      <a href="#" class="gallery-item"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&amp;q=80" alt="Layered gourmet sandwich" /></a>
+      <a href="#" class="gallery-item"><img src="https://images.unsplash.com/photo-1576107232684-1279f3908594?w=600&amp;q=80" alt="Crispy golden fries" /></a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER (LIGHT GREY TORN BAND) ================= -->
+  <footer class="footer torn-top-only" id="footer">
+
+    <!-- Subscription Bar -->
+    <div class="container">
+      <div class="subscribe-bar">
+        <a href="#home" class="logo footer-logo" aria-label="Tasty Foods Home">
+          <span class="logo-top">Tasty</span>
+          <span class="logo-bottom">FOODS</span>
+        </a>
+
+        <div class="subscribe-right">
+          <div class="subscribe-label">
+            <h3>Subscription News</h3>
+            <span>Subscribe to the weekly newsletter.</span>
+          </div>
+          <form class="subscribe-form" id="subscribeForm">
+            <input type="email" id="subscribeEmail" placeholder="Enter Email Address" required />
+            <button type="submit" class="btn btn-black">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Main Columns -->
+    <div class="container footer-main">
+      <div class="footer-grid">
+
+        <!-- Col 1 -->
+        <div class="footer-col footer-about">
+          <p>
+            Senectus amet lobortis metus convallis etiam dignissim parturient
+            tincidunt. Neque enim in cursus ac.
+          </p>
+          <div class="footer-highlight">
+            <strong>Book A Table</strong>
+            <a href="tel:+15551575651">+1-555-157-5651</a>
+          </div>
+          <div class="footer-highlight">
+            <strong>Opening Hours</strong>
+            <span>08:00 AM - 12:00 PM</span>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#testimonials">Testimonial</a></li>
+            <li><a href="#news">Blog</a></li>
+            <li><a href="#footer">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h4>Our Menu</h4>
+          <ul class="footer-links">
+            <li><a href="#menu" data-jump-category="burger">Burgers</a></li>
+            <li><a href="#menu" data-jump-category="all">Desserts</a></li>
+            <li><a href="#menu" data-jump-category="pizza">Pizza</a></li>
+            <li><a href="#menu" data-jump-category="pasta">Pasta</a></li>
+            <li><a href="#menu" data-jump-category="drinks">Cold Drinks</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="contact-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </span>
+              <span>3867 Hummingbird Way<br />Quincy, MA 02169</span>
+            </li>
+            <li>
+              <span class="contact-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+              </span>
+              <a href="tel:+15551575651">+1-555-157-5651</a>
+            </li>
+            <li>
+              <span class="contact-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </span>
+              <a href="mailto:tastyfoods@gmail.com">tastyfoods@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Copyright 2023 Tasty Foods. All Rights Reserved.</p>
+        <p class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span>|</span>
+          <a href="#">Terms of Use</a>
+        </p>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="cart-drawer-head">
+      <h3>Your <span>Cart</span></h3>
+      <button type="button" class="drawer-close" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty. Add something delicious!</p>
+    </div>
+    <div class="cart-drawer-foot">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button type="button" class="btn btn-red btn-block" id="checkoutBtn">Checkout Now</button>
+    </div>
+  </aside>
+
+  <!-- ================= BOOK A TABLE MODAL ================= -->
+  <div class="modal-backdrop" id="tableModal">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="tableModalTitle">
+      <button type="button" class="drawer-close modal-close" id="closeTableBtn" aria-label="Close modal">&times;</button>
+      <h3 id="tableModalTitle">Book a <span>Table</span></h3>
+      <p class="modal-sub">Reserve your table at Tasty Foods in seconds.</p>
+      <form id="tableForm" class="modal-form">
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <div class="modal-row">
+          <input type="date" required />
+          <input type="number" min="1" max="12" value="2" placeholder="Guests" required />
+        </div>
+        <button type="submit" class="btn btn-yellow btn-block">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
